@@ -1,0 +1,35 @@
+{
+  "name": "lizard-language",
+  "displayName": "Lizard Language",
+  "description": "Support Lizard Language in VSCode",
+   "icon": "icons/icon.png",
+   "publisher": "Luife",
+  "version": "0.0.1",
+  "repository": {
+        "type": "git",
+        "url": "https://github.com/Luifegames/lizard-language"
+    },
+  "engines": {
+    "vscode": "^1.66.2"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "lizard",
+      "aliases": ["Lizard", "Lizard"],
+      "extensions": [".lzd"],
+      "icon": {
+            "light": "./icons/icon.svg",
+            "dark": "./icons/icon.svg"
+        },
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "lizard",
+      "scopeName": "source.lizard",
+      "path": "./syntaxes/Lizard.tmLanguage.json"
+    }]
+  }
+}

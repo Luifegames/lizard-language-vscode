@@ -1,0 +1,45 @@
+{
+    "scopeName": "source.lizard",
+    "patterns": [
+        {
+            "match": "\\b(if|else|elif|while|print|and|or|not)\\b",
+            "name": "keyword.control.lizard"
+        },
+        {
+            "match": "\\b(true|false)\\b",
+            "name": "constant.language.lizard"
+        },
+        {
+            "match": "\\b(\\d+(\\.\\d+)?)\\b",
+            "name": "constant.numeric.lizard"
+        },
+        {
+            "match": "\".*?\"",
+            "name": "string.quoted.double.lizard"
+        },
+        {
+            "match": "//.*$",
+            "name": "comment.line.double-slash.lizard"
+        },
+        {
+            "match": "/\\*.*?\\*/",
+            "name": "comment.block.lizard"
+        },
+        {
+            "match": "\\b(\\w+)\\s*(?=\\=)",
+            "name": "variable.other.lizard"
+        },
+        {
+            "match": "\\b(not|and|or)\\b",
+            "name": "keyword.operator.logical.lizard"
+        },
+        {
+            "match": "(==|!=|<=|>=|<|>)",
+            "name": "keyword.operator.lizard"
+        },
+        {
+            "match": "(\\+|\\-|\\*|/|%=?)",
+            "name": "keyword.operator.arithmetic.lizard"
+        }
+    ]
+}
