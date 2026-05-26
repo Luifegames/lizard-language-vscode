@@ -1,45 +1,46 @@
 {
-    "scopeName": "source.lizard",
-    "patterns": [
-        {
-            "match": "\\b(if|else|elif|while|print|and|or|not)\\b",
-            "name": "keyword.control.lizard"
-        },
-        {
-            "match": "\\b(true|false)\\b",
-            "name": "constant.language.lizard"
-        },
-        {
-            "match": "\\b(\\d+(\\.\\d+)?)\\b",
-            "name": "constant.numeric.lizard"
-        },
-        {
-            "match": "\".*?\"",
-            "name": "string.quoted.double.lizard"
-        },
-        {
-            "match": "//.*$",
-            "name": "comment.line.double-slash.lizard"
-        },
-        {
-            "match": "/\\*.*?\\*/",
-            "name": "comment.block.lizard"
-        },
-        {
-            "match": "\\b(\\w+)\\s*(?=\\=)",
-            "name": "variable.other.lizard"
-        },
-        {
-            "match": "\\b(not|and|or)\\b",
-            "name": "keyword.operator.logical.lizard"
-        },
-        {
-            "match": "(==|!=|<=|>=|<|>)",
-            "name": "keyword.operator.lizard"
-        },
-        {
-            "match": "(\\+|\\-|\\*|/|%=?)",
-            "name": "keyword.operator.arithmetic.lizard"
-        }
-    ]
+  "scopeName": "source.lizard",
+  "name": "Lizard",
+  "patterns": [
+    {
+      "match": "\\b(if|else|elif|while|func|return|show)\\b",
+      "name": "keyword.control.lizard"
+    },
+
+    {
+      "match": "\\b(and|or|not)\\b",
+      "name": "keyword.operator.logical.lizard"
+    },
+
+    {
+      "match": "\\b(true|false|null)\\b",
+      "name": "constant.language.lizard"
+    },
+
+    {
+      "match": "\\b[0-9]+(\\.[0-9]+)?\\b",
+      "name": "constant.numeric.lizard"
+    },
+
+    {
+      "begin": "\"",
+      "end": "\"",
+      "name": "string.quoted.double.lizard"
+    },
+
+    {
+      "match": "//.*$",
+      "name": "comment.line.double-slash.lizard"
+    },
+
+    {
+      "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b(?=\\()",
+      "name": "entity.name.function.lizard"
+    },
+
+    {
+      "match": "[+\\-*/=<>!]+",
+      "name": "keyword.operator.lizard"
+    }
+  ]
 }

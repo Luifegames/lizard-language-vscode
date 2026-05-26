@@ -1,0 +1,35 @@
+{
+  "if": {
+    "prefix": "if",
+    "body": [
+      "if (${1:condition}) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "func": {
+    "prefix": "func",
+    "body": [
+      "func ${1:name}(${2:params}) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "while": {
+    "prefix": "while",
+    "body": [
+      "while (${1:condition}) {",
+      "    $0",
+      "}"
+    ]
+  },
+
+  "show": {
+    "prefix": "show",
+    "body": [
+      "show($0)"
+    ]
+  }
+}

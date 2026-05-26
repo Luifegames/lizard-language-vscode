@@ -30,6 +30,12 @@
       "language": "lizard",
       "scopeName": "source.lizard",
       "path": "./syntaxes/Lizard.tmLanguage.json"
-    }]
+    }],
+    "snippets": [
+      {
+        "language": "lizard",
+        "path": "./snippets/lizard.json"
+      }
+    ]
   }
 }
