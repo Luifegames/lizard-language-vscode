@@ -1,13 +1,13 @@
 {
-  "name": "lizard-language",
-  "displayName": "Lizard Language",
-  "description": "Support Lizard Language in VSCode",
+  "name": "chipojo-language",
+  "displayName": "Chipojo Language",
+  "description": "Support Chipojo Language in VSCode",
    "icon": "icons/icon.png",
    "publisher": "Luife",
   "version": "0.0.1",
   "repository": {
         "type": "git",
-        "url": "https://github.com/Luifegames/lizard-language"
+        "url": "https://github.com/Luifegames/chipojo-language"
     },
   "engines": {
     "vscode": "^1.66.2"
@@ -17,9 +17,9 @@
   ],
   "contributes": {
     "languages": [{
-      "id": "lizard",
-      "aliases": ["Lizard", "Lizard"],
-      "extensions": [".lzd"],
+      "id": "chipojo",
+      "aliases": ["Chipojo", "Chipojo"],
+      "extensions": [".chp"],
       "icon": {
             "light": "./icons/icon.svg",
             "dark": "./icons/icon.svg"
@@ -27,14 +27,14 @@
       "configuration": "./language-configuration.json"
     }],
     "grammars": [{
-      "language": "lizard",
-      "scopeName": "source.lizard",
-      "path": "./syntaxes/Lizard.tmLanguage.json"
+      "language": "chipojo",
+      "scopeName": "source.chipojo",
+      "path": "./syntaxes/Chipojo.tmLanguage.json"
     }],
     "snippets": [
       {
-        "language": "lizard",
-        "path": "./snippets/lizard.json"
+        "language": "chipojo",
+        "path": "./snippets/chipojo.json"
       }
     ]
   }
